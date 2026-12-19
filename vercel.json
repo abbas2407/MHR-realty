@@ -9,6 +9,7 @@
     { "source": "/platinum-orchids", "destination": "/platinum-orchids.html" }
   ],
   "redirects": [
+    { "source": "/((?!google9b6028f5cdca4b4f).*)", "has": [{ "type": "host", "value": "mhr-realty.vercel.app" }], "destination": "https://www.mhrrealty.in/$1", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/platinum-orchids.html", "destination": "/platinum-orchids", "permanent": true },
     { "source": "/platinum-orchid", "destination": "/platinum-orchids", "permanent": true }

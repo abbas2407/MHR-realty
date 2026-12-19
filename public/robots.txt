@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mhr-realty.vercel.app/sitemap.xml
+Sitemap: https://www.mhrrealty.in/sitemap.xml

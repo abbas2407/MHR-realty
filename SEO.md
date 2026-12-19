@@ -1,6 +1,6 @@
 # MHR Realty — SEO notes
 
-Production address used everywhere: `https://mhr-realty.vercel.app`
+Production address used everywhere: `https://www.mhrrealty.in`
 
 ## What the code does
 
@@ -15,11 +15,11 @@ Vercel runs `node build.mjs` and publishes `dist/`. Nothing to run by hand.
 
 **New page:** add it to `page-meta`, add a rewrite in `vercel.json`, then give it a route in the router script. It gets its own HTML file, head tags and sitemap entry.
 
-**Custom domain:** change `site` in `page-meta` and the sitemap line in `public/robots.txt`, run `node build.mjs --sync`, then set the old address to redirect in Vercel.
+**Domain change:** change `site` in `page-meta` and the sitemap line in `public/robots.txt`, run `node build.mjs --sync`, then update the host redirect in `vercel.json`. The old `mhr-realty.vercel.app` address redirects here.
 
 ## After deploy (you must do these)
 
-1. Open [Google Search Console](https://search.google.com/search-console), add a **URL prefix** property for `https://mhr-realty.vercel.app/`.
+1. Open [Google Search Console](https://search.google.com/search-console), add a **URL prefix** property for `https://www.mhrrealty.in/`.
 2. Choose **HTML file** verification and press Verify. The file `public/google9b6028f5cdca4b4f.html` is already on the site; keep it there for good. The meta tag is a second method: if Google shows a different `content` value for **HTML tag**, update `page-meta`.
 3. **Sitemaps** → submit `sitemap.xml`.
 4. **URL inspection** → request indexing for `/` and `/platinum-orchids`.
@@ -35,14 +35,14 @@ Indexing can take days to weeks. Nothing is indexed until Search Console says so
 - Address: Shop No. 9 & 11, 5th Floor, Mawin Zam Zam Plaza, Humayun Nagar, Hyderabad, Telangana 500006
 - Phone: +91 93472 23101
 - Email: mhrrealtyy@gmail.com
-- Website: https://mhr-realty.vercel.app
+- Website: https://www.mhrrealty.in
 - Instagram: https://www.instagram.com/mhr.realty/
 
 Old listings with the old phone number should be corrected.
 
 ### Priority order
 
-1. **Custom domain** (for example a `.in` or `.com`). Do this first: links earned on `vercel.app` are harder to move later.
+1. **Search Console** for the new domain (steps above). Use only `www.mhrrealty.in` in every listing.
 2. **Google Business Profile.** Category "Real estate consultant". Add office photos, hours, both URLs. Ask real clients for reviews and reply to them. This is the biggest local-search lever.
 3. **Bing Places** and **Apple Business Connect**, same details.
 4. **Property portals:** 99acres, MagicBricks, Housing.com, NoBroker, Square Yards, CommonFloor. List only plots that are really available.
